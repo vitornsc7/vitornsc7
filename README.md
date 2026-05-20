@@ -6,7 +6,7 @@
 
 ###
 
-<p align="left">Sou de Florianópolis (SC), estudante de Análise e Desenvolvimento de Sistemas. Atualmente, trabalho com minha própria empresa prestando serviços de desenvolvimento de Software.<br><br>Spring | Laravel | MySQL | React | Vue | Docker</p>
+<p align="left">Sou de Florianópolis (SC), estudante de Análise e Desenvolvimento de Sistemas. Atualmente, trabalho com minha própria empresa prestando serviços de desenvolvimento de Software.</p>
 
 ###
 
